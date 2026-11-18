@@ -39,6 +39,6 @@ Length 10000000, tracelog Log Every 1000 and treelog.t:tree File Name `primate-m
 The BEAUti steps were run by a script driving the real BEAUti 2.8.0-rc3 (JavaFX, headless) through the same buttons,
 menus and text fields a user clicks. Both files pass `beast -validate` with BEAST 2.8.0-rc3 and run to completion.
 
-Note that BEAUti 2.8 refuses XML files made by BEAUti 2.7 or earlier ("Can't open a BEAST 2 analysis"). The
-BEAST 2.7 versions of these files are on the
+Note that BEAUti 2.8 refuses XML files made by BEAUti 2.7 or earlier (a warning headed
+"Can't open a BEAST 2 analysis"). The BEAST 2.7 versions of these files are on the
 [beast2.7 version of this tutorial](https://github.com/Taming-the-BEAST/Introduction-to-BEAST2/tree/beast2.7).

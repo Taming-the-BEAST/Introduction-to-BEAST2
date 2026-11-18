@@ -139,7 +139,7 @@ Even though it is possible to create such files from scratch in a text editor, i
 
 To give BEAST2 access to the data, the alignment has to be added to the configuration file. 
 
-> Drag and drop the file `primate-mtDNA.nex` into the open BEAUti window (it should be on the **Partitions** tab). 
+> Drag and drop the file `primate-mtDNA.nex` onto the (empty) table in the **Partitions** tab of the open BEAUti window.
 >
 > Alternatively, use **File > Import Alignment** or click on the **+** in the bottom left-hand corner of the window, then locate and click on the alignment file.
 >
@@ -446,7 +446,7 @@ Now run BEAST2 and provide your newly created XML file as input. You can also ch
 > - Leave the other settings at their default values.
 >
 
-The drop-down menu next to the input file decides what happens if the output files already exist: with the default, **default: only write new log files**, BEAST2 stops instead of overwriting them, and with **overwrite: overwrite log files** it replaces them. Under **Run options**, **Prefer use of** is set to **Automatic**: BEAST2 then uses the BEAGLE library if it is installed, which makes the analysis run faster. The **Beagle Info** button tells you whether BEAGLE was found.
+The drop-down menu below **Input file:** decides what happens if the output files already exist: with the default, **default: only write new log files**, BEAST2 stops instead of overwriting them, and with **overwrite: overwrite log files** it replaces them. Under **Run options**, **Prefer use of** is set to **Automatic**: BEAST2 then uses the BEAGLE library if it is installed, which makes the analysis run faster. The **Beagle Info** button tells you whether BEAGLE was found.
 
 <figure>
 	<a id="fig:beast"></a>
@@ -459,7 +459,7 @@ The BEAST2 window should look similar to [Figure 12](#fig:beast).
 
 > Run **BEAST2** by clicking the `Run` button.
 
-BEAST2 will run until the specified number of steps in the chain is reached. While it is running, it will print the screenlog values to a console and store the tracelog and tree log values to files located in the same folder as the configuration XML file. The screen output will look approximately as shown in [Figure 13](#fig:beast_out). With the seed 777, the first line of the chain reports a start likelihood of -7773.9369.
+BEAST2 will run until the specified number of steps in the chain is reached. While it is running, it will print the screenlog values to a console and store the tracelog and tree log values to files located in the same folder as the configuration XML file. The screen output will look approximately as shown in [Figure 13](#fig:beast_out). With the seed 777, BEAST2 prints a start likelihood of about -7773.9369 (the line **Start likelihood:**, printed above the screen log).
 
 
 <figure>
@@ -542,9 +542,11 @@ You will be able to see all four distributions in one plot, similar to what is s
 
 Two very important summary statistics that we should pay attention to are the Auto-Correlation Time (ACT) and the Effective Sample Size (ESS). ACT is the average number of states in the MCMC chain that two samples have to be separated by for them to be uncorrelated, i.e. for them to be independent samples from the posterior. The ACT is estimated from the samples in the trace (excluding the burn-in). The ESS is the number of independent samples that the trace is equivalent to. This is calculated as the chain length (excluding the burn-in) divided by the ACT.
 
-The ESS is in general regarded as a quality-measure of the resulting sample sequence. It is unclear how to determine exactly how large should the ESS be for an analysis to be trustworthy. In general, an ESS of 200 is considered high enough to make the analysis useful. However, this is an arbitrary number and you should always use your own judgment to decide if the analysis has converged or not. As you can see in [Figure 14](#fig:tracer_bad), ESS values below 100 are coloured in red, which means that we should not trust the value of the statistics, and ESS values between 100 and 200 are coloured in yellow. In our run (with a burn-in of 10%), seven parameters have an ESS below 100, the lowest being **kappa.3rdpos** with an ESS of about 40, and five more have an ESS between 100 and 200.
+The ESS is in general regarded as a quality-measure of the resulting sample sequence. It is unclear how to determine exactly how large should the ESS be for an analysis to be trustworthy. In general, an ESS of 200 is considered high enough to make the analysis useful. However, this is an arbitrary number and you should always use your own judgment to decide if the analysis has converged or not. As you can see in [Figure 14](#fig:tracer_bad), ESS values below 100 are coloured in red, which means that we should not trust the value of the statistics, and ESS values between 100 and 200 are coloured in yellow. In our run (with a burn-in of 10%), seven parameters have an ESS below 100, the lowest being **kappa.3rdpos** with an ESS of about 40, and five more (two parameters, the prior and two tree likelihoods) have an ESS between 100 and 200.
 
 If a lot of statistics have red or yellow coloured ESS values, we have not sufficiently explored the posterior space. This is most likely a result of the chain not running long enough. Try running the same analysis as before, but with a longer chain. 
+
+Note that BEAUti 2.8 can only load XML files that were made with BEAUti 2.8. If you try to load a file made with an earlier version of BEAUti (for example the XML files of the BEAST 2.7 version of this tutorial), BEAUti refuses it with a warning headed "Can't open a BEAST 2 analysis". BEAST 2.8 itself can still run most of these files.
 
 > First load the XML configuration file into BEAUti again by pressing **File > Load** and select the `primate-mtDNA.xml` file. Within BEAUti, go to the **MCMC** tab:
 >
@@ -556,9 +558,7 @@ If a lot of statistics have red or yellow coloured ESS values, we have not suffi
 >
 > Run BEAST2 again with the updated configuration file and the same seed of **777**. 
 
-Note that BEAUti 2.8 can only load XML files that were made with BEAUti 2.8. If you try to load a file made with an earlier version of BEAUti (for example the XML files of the BEAST 2.7 version of this tutorial), BEAUti refuses it with the message "Can't open a BEAST 2 analysis". BEAST 2.8 itself can still run most of these files.
-
-This will take a bit more time (about 5 minutes on our computer). [Figure 16](#fig:tracer_better) shows the estimates from a longer run. In this case all parameters have ESS values larger than 200 (the lowest is again **kappa.3rdpos**, with an ESS of about 420). Remember that MCMC is a stochastic algorithm, so if you set a different seed the actual numbers will not be exactly the same as those depicted in the figure.
+This will take a bit more time (about 5 minutes on our computer). [Figure 16](#fig:tracer_better) shows the estimates from a longer run. In this case all parameters have ESS values larger than 200 (the lowest is again **kappa.3rdpos**, with an ESS of about 420). Remember that MCMC is a stochastic algorithm, so your numbers will not be exactly the same as those depicted in the figure, even if you use the same seed.
 
 <figure>
 	<a id="fig:tracer_better"></a>

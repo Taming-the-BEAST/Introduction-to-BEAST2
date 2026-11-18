@@ -16,7 +16,8 @@ options are the same as the TreeAnnotator settings in the tutorial (Burn in perc
 
 Effective sample sizes (10% burn-in, computed as in Tracer):
 
-- `primate-mtDNA.log`: lowest ESS 42 (`kappa.3rdpos`); 7 parameters have ESS below 100 and 5 more are below 200.
+- `primate-mtDNA.log`: lowest ESS 42 (`kappa.3rdpos`); 7 parameters have ESS below 100, and 5 more columns
+  (2 parameters, the prior and 2 tree likelihoods) have ESS between 100 and 200.
 - `primate-mtDNA_long.log`: lowest ESS 424 (`kappa.3rdpos`); all parameters have ESS above 200.
 
 Runs with the same seed are not exactly reproducible in BEAST 2.8: the adaptable operator samplers that BEAUti uses
