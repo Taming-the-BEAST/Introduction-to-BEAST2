@@ -263,9 +263,9 @@ We are using an HKY substitution model with empirical frequencies. This will fix
 
 Next, select the **Clock Model** tab at the top of the main window. This is where we set up the molecular clock model. For this exercise we are going to leave the selection at the default value of a strict molecular clock, because this data is very clock-like and does not need rate variation among branches to be included in the model.
 
-> Click on the **Clock Models** tab and view the setup _(but don't do anything)_.
+> Click on the **Clock Model** tab and view the setup _(but don't do anything)_.
 
-Note that the **estimate** box next to **Clock.rate** is not checked (and greyed out).
+The drop-down menu at the top shows **Strict Clock**. The other clock models offered are **Random Local Clock** and **Optimised Relaxed Clock** (from the ORC package, which is installed together with BEAST 2.8); relaxed clocks are covered in later tutorials. Note that the **estimate** box next to **Clock.rate** is not checked (and greyed out).
 
 
 
