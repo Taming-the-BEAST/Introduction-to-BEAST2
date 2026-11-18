@@ -11,7 +11,9 @@ BEAST2 XML files used in the tutorial.
 
 Both files were made with BEAUti from **BEAST 2.8.0-rc3** (Standard template), by following the tutorial text step by
 step. Only the packages that come with the BEAST 2.8.0-rc3 installers were installed: CCD 1.2.2, bModelTest 1.4.0,
-ORC 1.3.1, SA 2.3.0 and starbeast3 1.3.1. The files use no package classes, so their header reads
+ORC 1.3.1, SA 2.3.0 and starbeast3 1.3.1. BEAUti lists in the `required=` attribute of the header every package whose
+classes the analysis uses. A BEAST 2.8 installation keeps BEAST.base in the package folder like any other package, and
+these files use classes from BEAST.base only (none from the bundled packages), so their header reads
 `required="BEAST.base v2.8.0"`.
 
 `primate-mtDNA.xml`:
