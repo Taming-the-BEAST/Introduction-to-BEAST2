@@ -1,2 +1,25 @@
 # Precooked runs
-Add the output files of running the XML files in `../xml/` in BEAST2 here. At the least this should include `.log` files that can be analysed in Tracer. Please also add the `.trees` files if the trees are analysed in the tutorial.
+
+Output of running the XML files in `../xml/` with **BEAST 2.8.0-rc3** (BEAGLE 4.1.0, CPU), with only the packages that
+come with the BEAST 2.8.0-rc3 installers (CCD 1.2.2 is needed for the CCD0 summary tree).
+
+| File | Made with |
+|---|---|
+| `primate-mtDNA.log`, `primate-mtDNA.trees` | `beast -seed 777 -overwrite primate-mtDNA.xml` (1'000'000 steps, about 35 s) |
+| `primate-mtDNA_long.log`, `primate-mtDNA_long.trees` | `beast -seed 777 -overwrite primate-mtDNA_long.xml` (10'000'000 steps, about 5.5 min) |
+| `Primates.MCC.tree` | `treeannotator -burnin 10 -height mean -topology MCC primate-mtDNA.trees Primates.MCC.tree` |
+| `Primates.CCD0_MAP.tree` | `treeannotator -burnin 10 -height mean -topology CCD0 primate-mtDNA.trees Primates.CCD0_MAP.tree` |
+
+Both summary trees are made from the same tree file, `primate-mtDNA.trees`, as in the tutorial text. The command-line
+options are the same as the TreeAnnotator settings in the tutorial (Burn in percentage 10, Posterior probability limit
+0, Mean heights; Maximum clade credibility tree or MAP (CCD0)).
+
+Effective sample sizes (10% burn-in, computed as in Tracer):
+
+- `primate-mtDNA.log`: lowest ESS 42 (`kappa.3rdpos`); 7 parameters have ESS below 100 and 5 more are below 200.
+- `primate-mtDNA_long.log`: lowest ESS 424 (`kappa.3rdpos`); all parameters have ESS above 200.
+
+Runs with the same seed are not exactly reproducible in BEAST 2.8: the adaptable operator samplers that BEAUti uses
+(for example for kappa, the gamma shape and the clock rate) choose between proposals partly by how long each one takes
+to compute. Two runs with seed 777 start with the same likelihood (-7773.9369) and are identical for the first
+tens of thousands of steps, but then diverge. The results agree statistically.
