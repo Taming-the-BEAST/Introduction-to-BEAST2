@@ -42,6 +42,8 @@ BEAST2 ([https://www.beast2.org](https://www.beast2.org)) is a free software pac
 
 BEAST 2.8 comes with its own Java, so you do not need to install Java separately. The BEAST 2.8 installers also come with a few packages already installed: **CCD**, which we use at the end of this tutorial, as well as **bModelTest**, **ORC**, **SA** and **starbeast3**. You will see some of these packages appear as options in BEAUti, but we will not use them here.
 
+On macOS, drag the whole `BEAST 2.8.0` folder to your Applications folder and keep its contents together: BEAUti, TreeAnnotator and the other apps use the Java that is bundled inside BEAST.app. The BEAGLE library, which can make BEAST much faster, is optional and is installed separately ([https://github.com/beagle-dev/beagle-lib](https://github.com/beagle-dev/beagle-lib)). Packages are kept in `~/Library/Application Support/BEAST/2.8` (macOS), `~/.beast/2.8` (Linux) or `%USERPROFILE%\BEAST\2.8` (Windows).
+
 
 ### BEAUti2 - Bayesian Evolutionary Analysis Utility
 
