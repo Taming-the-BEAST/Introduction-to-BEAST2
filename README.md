@@ -38,7 +38,7 @@ In this simple tutorial you will get acquainted with the basic workflow of BEAST
 
 ### BEAST2 - Bayesian Evolutionary Analysis Sampling Trees 2
 
-BEAST2 ([https://www.beast2.org](https://www.beast2.org)) is a free software package for Bayesian evolutionary analysis of molecular sequences using MCMC and strictly oriented toward inference using rooted, time-measured phylogenetic trees. This tutorial is written for BEAST v{{ page.beastversion_tutorial }} {% cite Bouckaert2014  Bouckaert2019 --file Introduction-to-BEAST2/master-refs %}. BEAST 2.8 can be downloaded from [https://github.com/CompEvol/beast3/releases](https://github.com/CompEvol/beast3/releases).
+BEAST2 ([https://www.beast2.org](https://www.beast2.org)) is a free software package for Bayesian evolutionary analysis of molecular sequences using MCMC and strictly oriented toward inference using rooted, time-measured phylogenetic trees. This tutorial is written for BEAST v{{ page.beastversion_tutorial }} {% cite Bouckaert2014  Bouckaert2019 --file Introduction-to-BEAST2/master-refs %}. BEAST 2.8 can be downloaded from [https://www.beast2.org](https://www.beast2.org).
 
 BEAST 2.8 comes with its own Java, so you do not need to install Java separately. The BEAST 2.8 installers also come with a few packages already installed: **CCD**, which we use at the end of this tutorial, as well as **bModelTest**, **ORC**, **SA** and **starbeast3**. You will see some of these packages appear as options in BEAUti, but we will not use them here.
 
@@ -784,7 +784,6 @@ The content of this tutorial is based on the [Divergence Dating Tutorial with BE
 
 - [Bayesian Evolutionary Analysis with BEAST 2](https://www.beast2.org/book/) {% cite BEAST2book2014 --file Introduction-to-BEAST2/master-refs %}
 - BEAST 2 website and documentation: [https://www.beast2.org/](https://www.beast2.org/)
-- BEAST 2.8 releases: [https://github.com/CompEvol/beast3/releases](https://github.com/CompEvol/beast3/releases)
 - BEAST 1 website and documentation: [https://beast.community](https://beast.community)
 - Join the BEAST user discussion: [https://groups.google.com/g/beast-users](https://groups.google.com/g/beast-users)
 - [Tree ESS Tutorial](https://linguaphylo.github.io/tutorials/tree-ess/)
