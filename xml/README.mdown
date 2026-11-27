@@ -9,8 +9,8 @@ BEAST2 XML files used in the tutorial.
 
 ## How the files were made
 
-Both files were made with BEAUti from **BEAST 2.8.0-rc3** (Standard template), by following the tutorial text step by
-step. Only the packages that come with the BEAST 2.8.0-rc3 installers were installed: CCD 1.2.2, bModelTest 1.4.0,
+Both files were made with BEAUti from **BEAST 2.8.0** (Standard template), by following the tutorial text step by
+step. Only the packages that come with the BEAST 2.8.0 installers were installed: CCD 1.2.2, bModelTest 1.4.0,
 ORC 1.3.1, SA 2.3.0 and starbeast3 1.3.1. BEAUti lists in the `required=` attribute of the header every package whose
 classes the analysis uses. A BEAST 2.8 installation keeps BEAST.base in the package folder like any other package, and
 these files use classes from BEAST.base only (none from the bundled packages), so their header reads
@@ -34,12 +34,12 @@ these files use classes from BEAST.base only (none from the bundled packages), s
    File Name `primate-mtDNA.trees` (the default would be `$(filebase)-$(tree).trees`), Log Every 1000 (default).
 8. **File > Save** as `primate-mtDNA.xml`.
 
-`primate-mtDNA_long.xml`: **File > Load** `primate-mtDNA.xml` in BEAUti 2.8.0-rc3, then on the **MCMC** tab set Chain
+`primate-mtDNA_long.xml`: **File > Load** `primate-mtDNA.xml` in BEAUti 2.8.0, then on the **MCMC** tab set Chain
 Length 10000000, tracelog Log Every 1000 and treelog.t:tree File Name `primate-mtDNA_long.trees`, and save as
 `primate-mtDNA_long.xml`. A `diff` of the two files shows only these three attributes.
 
-The BEAUti steps were run by a script driving the real BEAUti 2.8.0-rc3 (JavaFX, headless) through the same buttons,
-menus and text fields a user clicks. Both files pass `beast -validate` with BEAST 2.8.0-rc3 and run to completion.
+The BEAUti steps were run by a script driving the real BEAUti 2.8.0 (JavaFX, headless) through the same buttons,
+menus and text fields a user clicks. Both files pass `beast -validate` with BEAST 2.8.0 and run to completion.
 
 Note that BEAUti 2.8 refuses XML files made by BEAUti 2.7 or earlier (a warning headed
 "Can't open a BEAST 2 analysis"). The BEAST 2.7 versions of these files are on the

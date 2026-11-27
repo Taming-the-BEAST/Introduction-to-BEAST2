@@ -1,7 +1,7 @@
 # Precooked runs
 
-Output of running the XML files in `../xml/` with **BEAST 2.8.0-rc3** (BEAGLE 4.1.0, CPU), with only the packages that
-come with the BEAST 2.8.0-rc3 installers (CCD 1.2.2 is needed for the CCD0 summary tree).
+Output of running the XML files in `../xml/` with **BEAST 2.8.0** (BEAGLE 4.1.0, CPU), with only the packages that
+come with the BEAST 2.8.0 installers (CCD 1.2.2 is needed for the CCD0 summary tree).
 
 | File | Made with |
 |---|---|
